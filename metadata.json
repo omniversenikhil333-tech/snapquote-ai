@@ -1,0 +1,6 @@
+{
+  "name": "SnapQuote AI",
+  "description": "Instant AI estimation & professional quote builder for home service trades with deterministic pricing",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
