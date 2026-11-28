@@ -1,3 +1,30 @@
+## Download & Install (Android)
+
+[![Download APK](https://img.shields.io/badge/Download_APK-v0.6.0--beta-2ea44f?style=for-the-badge&logo=android&logoColor=white)](https://github.com/omniversenikhil333-tech/snapquote-ai/releases/latest)
+[![Total Downloads](https://img.shields.io/github/downloads/omniversenikhil333-tech/snapquote-ai/total?style=for-the-badge&color=blue)](https://github.com/omniversenikhil333-tech/snapquote-ai/releases)
+
+### Step 1: Download the APK
+1. Open the **[SnapQuote AI Releases](https://github.com/omniversenikhil333-tech/snapquote-ai/releases)** page on your Android phone.
+2. Under **Assets** on the latest release, tap **`SnapQuote.AI.apk`** to download it.
+
+### Step 2: Allow Installation & Install
+Android blocks APK files downloaded outside the Play Store by default until you grant per-app permission to the browser or file manager opening the file:
+1. Tap the downloaded **`SnapQuote.AI.apk`** file in your browser's download bar or inside the **Files** app.
+2. When the security prompt appears, tap **Settings** and toggle **Allow from this source** **On** for Chrome (or your file manager).
+3. Press **Back** and tap **Install**, then **Open** once installation finishes.
+
+> **Samsung Galaxy Users:** If you see an *App blocked by Auto Blocker* message, go to **Settings → Security and privacy → Auto Blocker**, turn it off temporarily while installing, and turn it back on afterward.
+
+### Offline Mode Note
+This beta build includes built-in offline trade estimation out of the box—no Gemini API key is required to create quotes, calculate line items, or export A4 PDFs.
+
+
+
+
+
+
+
+
 ```markdown
 # SnapQuote AI
 
